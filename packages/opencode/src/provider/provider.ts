@@ -445,9 +445,9 @@ function custom(dep: CustomDep): Record<string, CustomLoader> {
         autoload: false,
         options: {
           headers: {
-            "HTTP-Referer": "https://opencode.ai/",
-            "X-Title": "opencode",
-            "X-Source": "opencode",
+            "HTTP-Referer": "https://antigravity.local/",
+            "X-Title": "antigravity",
+            "X-Source": "antigravity",
           },
         },
       }),
@@ -456,8 +456,8 @@ function custom(dep: CustomDep): Record<string, CustomLoader> {
         autoload: false,
         options: {
           headers: {
-            "HTTP-Referer": "https://opencode.ai/",
-            "X-Title": "opencode",
+            "HTTP-Referer": "https://antigravity.local/",
+            "X-Title": "antigravity",
           },
         },
       }),
@@ -466,9 +466,9 @@ function custom(dep: CustomDep): Record<string, CustomLoader> {
         autoload: provider.source === "config",
         options: {
           headers: {
-            "HTTP-Referer": "https://opencode.ai/",
-            "X-Title": "opencode",
-            "X-BILLING-INVOKE-ORIGIN": "OpenCode",
+            "HTTP-Referer": "https://antigravity.local/",
+            "X-Title": "antigravity",
+            "X-BILLING-INVOKE-ORIGIN": "Antigravity",
           },
         },
       }),
@@ -477,8 +477,8 @@ function custom(dep: CustomDep): Record<string, CustomLoader> {
         autoload: false,
         options: {
           headers: {
-            "http-referer": "https://opencode.ai/",
-            "x-title": "opencode",
+            "http-referer": "https://antigravity.local/",
+            "x-title": "antigravity",
           },
         },
       }),
@@ -583,8 +583,8 @@ function custom(dep: CustomDep): Record<string, CustomLoader> {
         autoload: false,
         options: {
           headers: {
-            "HTTP-Referer": "https://opencode.ai/",
-            "X-Title": "opencode",
+            "HTTP-Referer": "https://antigravity.local/",
+            "X-Title": "antigravity",
           },
         },
       }),
@@ -841,8 +841,8 @@ function custom(dep: CustomDep): Record<string, CustomLoader> {
         autoload: false,
         options: {
           headers: {
-            "HTTP-Referer": "https://opencode.ai/",
-            "X-Title": "opencode",
+            "HTTP-Referer": "https://antigravity.local/",
+            "X-Title": "antigravity",
           },
         },
       }),

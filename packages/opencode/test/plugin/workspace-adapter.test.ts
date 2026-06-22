@@ -103,7 +103,7 @@ describe("plugin.workspace", () => {
           path.join(dir, "opencode.json"),
           JSON.stringify(
             {
-              $schema: "https://opencode.ai/config.json",
+              $schema: "https://antigravity.local/schemas/config.json",
               plugin: [pathToFileURL(file).href],
             },
             null,

@@ -47,7 +47,7 @@ const bootstrapFixture = Effect.gen(function* () {
     Bun.write(
       path.join(dir, "opencode.json"),
       JSON.stringify({
-        $schema: "https://opencode.ai/config.json",
+        $schema: "https://antigravity.local/schemas/config.json",
         plugin: [pathToFileURL(pluginFile).href],
       }),
     ),

@@ -406,7 +406,7 @@ describe("workspace HttpApi", () => {
             "content-type": "application/json",
             "x-opencode-workspace": "internal",
           },
-          body: JSON.stringify({ $schema: "https://opencode.ai/config.json" }),
+          body: JSON.stringify({ $schema: "https://antigravity.local/schemas/config.json" }),
         })
 
         const responseBody = yield* response.text
@@ -423,7 +423,7 @@ describe("workspace HttpApi", () => {
               "content-type": "application/json",
               "x-target-auth": "secret",
             }),
-            body: JSON.stringify({ $schema: "https://opencode.ai/config.json" }),
+            body: JSON.stringify({ $schema: "https://antigravity.local/schemas/config.json" }),
           },
         ])
         expect(forwarded[0]?.headers).not.toHaveProperty("x-opencode-directory")

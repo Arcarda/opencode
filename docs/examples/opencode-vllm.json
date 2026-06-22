@@ -1,0 +1,38 @@
+{
+  "$schema": "https://antigravity.local/schemas/config.json",
+  "provider": {
+    "vllm": {
+      "api": "openai-compatible",
+      "env": ["VLLM_API_KEY"],
+      "options": {
+        "baseURL": "http://localhost:8000/v1"
+      },
+      "models": {
+        "deepseek-coder-v2-lite-instruct": {
+          "name": "deepseek-coder-v2-lite-instruct"
+        },
+        "llama-3.1-8b-instruct": {
+          "name": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+        },
+        "qwen-2.5-7b-instruct": {
+          "name": "Qwen/Qwen2.5-7B-Instruct"
+        },
+        "codestral-1.0": {
+          "name": "mistralai/Codestral-1.0"
+        }
+      }
+    },
+    "ollama": {
+      "api": "openai-compatible",
+      "options": {
+        "baseURL": "http://localhost:11434/v1"
+      },
+      "models": {
+        "llama3.1:8b": {},
+        "qwen2.5:7b": {},
+        "deepseek-coder-v2": {}
+      }
+    }
+  },
+  "model": "vllm/deepseek-coder-v2-lite-instruct"
+}
